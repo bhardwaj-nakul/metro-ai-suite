@@ -21,7 +21,7 @@
 #
 # Configuration:
 #   REGISTRY_URL              - Image registry prefix (default: intel)
-#   TAG                       - Shared image tag (default: 2026.3.0-rc3)
+#   TAG                       - Shared image tag (default: 2026.3.0)
 #   MULTIMODAL_EMBEDDING_MODEL - Embedding model (default: CLIP/clip-vit-b-32)
 #   DATAPREP_EMBEDDING_DEVICE - Indexing embedding device (default: CPU)
 #   DATAPREP_DETECTION_DEVICE - Object detection device (default: CPU)
@@ -50,7 +50,7 @@ SHELL := bash
 # ==============================================================================
 
 SERVICE_NAME := live-video-search
-VERSION ?= 2026.3.0-rc3
+VERSION ?= 2026.3.0
 
 # ==============================================================================
 # Image Configuration
@@ -59,9 +59,9 @@ VERSION ?= 2026.3.0-rc3
 # Registry and tag defaults
 REGISTRY_URL ?= intel
 PROJECT_NAME ?=
-TAG ?= 2026.3.0-rc3
+TAG ?= 2026.3.0
 VSS_STACK_TAG ?= $(TAG)
-SMART_NVR_STACK_TAG ?= 2026.3.0-rc2
+SMART_NVR_STACK_TAG ?= 2026.3.0
 
 # Compute REGISTRY the same way setup.sh does: REGISTRY_URL/PROJECT_NAME/
 REGISTRY := $(if $(REGISTRY_URL),$(REGISTRY_URL)/)$(if $(PROJECT_NAME),$(PROJECT_NAME)/)
@@ -619,9 +619,9 @@ help:
 	@echo "CONFIGURATION VARIABLES"
 	@echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 	@echo "  REGISTRY_URL            Image registry prefix (default: intel)"
-	@echo "  TAG                     Shared image tag (default: 2026.3.0-rc3)"
+	@echo "  TAG                     Shared image tag (default: 2026.3.0)"
 	@echo "  VSS_STACK_TAG           Override tag for VSS services (default: TAG)"
-	@echo "  SMART_NVR_STACK_TAG     Override tag for Smart NVR services (default: 2026.3.0-rc2)"
+	@echo "  SMART_NVR_STACK_TAG     Override tag for Smart NVR services (default: 2026.3.0)"
 	@echo "  MULTIMODAL_EMBEDDING_MODEL  Embedding model (default: CLIP/clip-vit-b-32)"
 	@echo "  APP_HOST_PORT           Main app port (default: 12345)"
 	@echo "  DATAPREP_EMBEDDING_DEVICE  Indexing embedding device: CPU, GPU, or NPU"

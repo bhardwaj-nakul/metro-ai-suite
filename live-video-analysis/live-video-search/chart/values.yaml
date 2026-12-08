@@ -1,8 +1,8 @@
 global:
   registry: "intel"
-  tag: "2026.3.0-rc3"
+  tag: "2026.3.0"
   vssStackTag: ""
-  smartNvrStackTag: "2026.3.0-rc2"
+  smartNvrStackTag: "2026.3.0"
   pullPolicy: ""
   vectordbBackend: "vdms" # vdms | milvus
 
@@ -473,7 +473,7 @@ metrics-manager:
   coLocateWithDataPrep: true
   image:
     repository: intel/metrics-manager
-    tag: "2026.3.0-rc2"
+    tag: "2026.3.0"
     pullPolicy: IfNotPresent
 
 vdms-vector-db:
