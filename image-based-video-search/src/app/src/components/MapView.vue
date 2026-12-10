@@ -8,7 +8,7 @@
           alt="QR code linking to the image-based-video-search documentation"
         />
         <a
-          href="https://docs.openedgeplatform.intel.com/dev/edge-ai-suites/image-based-video-search/index.html"
+          href="https://docs.openedgeplatform.intel.com/2026.3/edge-ai-suites/image-based-video-search/index.html"
           target="_blank"
           rel="noopener noreferrer"
         >IBVS Documentation</a>
@@ -132,7 +132,7 @@ html, body {
 }
 
 #text p {
- 
+
   text-align: center;
 }
 </style>
