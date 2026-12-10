@@ -75,7 +75,7 @@ global:
       # This applies only to QwenText models on NPU. Leaving it empty will use the default values.
       # Defaults give a working configuration for typical use cases in the multimodal-embedding-serving service.
       # Note: QwenText models are used for embedding in multimodal-embedding-serving service and may have specific configuration on NPU.
-      # Please refer to the https://github.com/open-edge-platform/edge-ai-libraries/blob/main/microservices/multimodal-embedding-serving/docs/user-guide/qwentext-on-npu.md for more details.
+      # Please refer to the https://github.com/open-edge-platform/edge-ai-libraries/blob/release-2026.3.0/microservices/multimodal-embedding-serving/docs/user-guide/qwentext-on-npu.md for more details.
       embeddingStaticSeqLen: ""
       embeddingChunkLongText: ""
 

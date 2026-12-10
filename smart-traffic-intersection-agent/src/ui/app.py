@@ -452,13 +452,13 @@ def _device_security_panel_html():
 def _get_widget_stylesheet():
     # Custom CSS for better styling - theme-aware
     is_light_theme = Config.get_ui_theme() == "light"
-    
+
     # Define theme colors
     bg_primary = "#ffffff" if is_light_theme else "#1f2937"
     bg_secondary = "#f8fafc" if is_light_theme else "#374151"
     border_color = "#e2e8f0" if is_light_theme else "#4b5563"
     text_primary = "#1f2937" if is_light_theme else "#f3f4f6"
-    
+
     css = f"""
 		.gradio-container {{
 			max-width: 1400px !important;
@@ -467,14 +467,14 @@ def _get_widget_stylesheet():
 			background: {bg_primary} !important;
 			font-family: Arial, sans-serif !important;
 		}}
-		
+
 		.block {{
 			border-radius: 12px !important;
 			border: 1px solid {border_color} !important;
 			box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
 			background: {bg_secondary} !important;
 		}}
-		
+
 		.alert-urgent {{
 			background: linear-gradient(135deg, #ff4444, #cc0000) !important;
 			color: white !important;
@@ -483,7 +483,7 @@ def _get_widget_stylesheet():
 			margin: 4px !important;
 			border-left: 4px solid #ff0000 !important;
 		}}
-		
+
 		.alert-advisory {{
 			background: linear-gradient(135deg, #ff8800, #cc6600) !important;
 			color: white !important;
@@ -492,22 +492,22 @@ def _get_widget_stylesheet():
 			margin: 4px !important;
 			border-left: 4px solid #ff6600 !important;
 		}}
-		
+
 		.status-good {{
 			color: #10b981 !important;
 			font-weight: bold !important;
 		}}
-		
+
 		.status-warning {{
 			color: #f59e0b !important;
 			font-weight: bold !important;
 		}}
-		
+
 		.status-critical {{
 			color: #ef4444 !important;
 			font-weight: bold !important;
 		}}
-		
+
 		.metric-card {{
 			background: {bg_secondary} !important;
 			border-radius: 12px !important;
@@ -516,7 +516,7 @@ def _get_widget_stylesheet():
 			border: 1px solid {border_color} !important;
 			box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
 		}}
-		
+
 		.metric-value {{
 			font-size: 2em !important;
 			font-weight: bold !important;
@@ -531,13 +531,13 @@ def _get_widget_stylesheet():
 			margin-top: 5px;
 			text-align: center;
 		}}
-		
+
 		/* Gallery styling */
 		.gallery {{
 			border-radius: 12px !important;
 			overflow: hidden !important;
 		}}
-		
+
 		/* Button styling */
 		.primary {{
 			background: linear-gradient(135deg, #3b82f6, #1e40af) !important;
@@ -551,7 +551,7 @@ def _get_widget_stylesheet():
 
 def create_dashboard_interface():
     """Create the main dashboard interface"""
-    
+
     with gr.Blocks(
         title=Config.get_app_title(),
     ) as interface:
@@ -601,11 +601,11 @@ def create_dashboard_interface():
         with gr.Row():
             with gr.Column(scale=1):
                 gr.HTML(_metrics_panel_html())
-        
+
         # Invisible Debug panel and debug mode toggle button at the bottom
         with gr.Row(elem_id="footer-actions"):
             with gr.Column(scale=3):
-                pass  
+                pass
             with gr.Column(scale=1):
                 with gr.Row():
                     debug_mode = gr.Checkbox(label="🐞 Show Debug Info", value=False, container=False, visible=False)
@@ -618,18 +618,18 @@ def create_dashboard_interface():
             <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 0;text-align:center">
               <h3 style="margin:0 0 8px 0;font-size:14px">Scan for Documentation</h3>
               <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUgAAAFIAQMAAAAI2vVwAAAABlBMVEUAAAD///+l2Z/dAAAAAnRSTlP//8i138cAAAAJcEhZcwAACxIAAAsSAdLdfvwAAAGxSURBVGiB7dVLbsRACATQuv+liWKqgJYmMp1FsqmOY/Xn2QtgMGI7YGn5HxI5NP2+8+ABPLVcyw7s858PKSt9armVjHvOyJmAPrW8lgx8lnQlwfKXsjYy5rlheS/VAWYOdIKxsFzJ+nJ9/Pv4jbP8WWpAjYBmnoXlWqqjhuL/XOOJ6Eq2fJdaZrnq2xUs4EApy53sqKPjr9OzM1guZM2qgEflztdZbiSqjFHhjqjOwJvlVsYs5oA8M6F9y63ECC9XOOZRObJcyCphpgCdCy6r81puZIY9d1S7UdGvErfcSfAoGaq29Q6mwnIrURdDnjPoBeOFlkuZVE2iuwKTYHkhx7L6RNQ+JrZcyOoOXceE+ZTWljuZAe8o103zrmTLd0kXh8lzMsByL4niLOxQOcdxWb7LrmCtQg9VQiyv5BNo3TGIQm65l90cNK0CD3YHyyvJpTZD4a8RlmupkcVLNFKhpeVOdnB5yB6BqEUlyHIhO+7ddZkDZSAsLySgcMfoDSMngOW9ZAWnRp1EPWp5I7uc1SRY3J0Vy5UcW1GPYThYXkj+/vNqVWnoy3Ihl8PS8u/lF41xuuvPtX4OAAAAAElFTkSuQmCC" style="width:140px;height:140px" alt="QR code linking to the smart traffic intersection agent documentation"/>
-              <a href="https://docs.openedgeplatform.intel.com/dev/edge-ai-suites/smart-traffic-intersection-agent/index.html" target="_blank" rel="noopener noreferrer" style="margin-top:8px;font-size:12px">Smart Traffic Intersection Agent Documentation</a>
+              <a href="https://docs.openedgeplatform.intel.com/2026.3/edge-ai-suites/smart-traffic-intersection-agent/index.html" target="_blank" rel="noopener noreferrer" style="margin-top:8px;font-size:12px">Smart Traffic Intersection Agent Documentation</a>
             </div>
             """
         )
-        
+
         # Show/hide debug panel
         debug_mode.change(
             fn=lambda x: gr.update(visible=x),
             inputs=debug_mode,
             outputs=debug_panel_component
         )
-        
+
         # Load Intel hardware info on page load
         interface.load(
             fn=get_hardware_info,
@@ -704,11 +704,11 @@ def main():
     logger.info(f"API URL: {Config.get_api_url()}")
     logger.info(f"Server: {Config.get_app_host()}:{Config.get_app_port()}")
     logger.info("Configured to use API endpoint for data")
-    
+
     try:
         # Create and launch the interface
         interface = create_dashboard_interface()
-        
+
         # NOTE:- This one line fix to increase concurrency limit, solves the issue with UI refresh or multiple connections to UI taking longer time.
         # However, this is not a satisfactory fix. Keeping this along with the actual fix done in websocket server and client connection modules.
         interface.queue(max_size=40, default_concurrency_limit=20)
@@ -726,14 +726,14 @@ def main():
             css=_get_widget_stylesheet(),
             theme=gr.themes.Base() if Config.get_ui_theme() == "light" else gr.themes.Monochrome(),
         )
-        
+
         # Mount the metrics stream proxy *after* launch().
         _mount_metrics_stream_proxy(interface.server_app)
         logger.info("Metrics Manager stream proxy mounted at /metrics/stream")
 
         # Block the main thread so the server keeps running.
         interface.block_thread()
-        
+
     except KeyboardInterrupt:
         logger.info("Application stopped by user")
         import sys
